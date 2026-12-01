@@ -1,0 +1,33 @@
+# ===== 真实使用数据：绝不提交 =====
+# usage.db 含逐条采样记录；reports/ 含逐日访问明细与访问过的域名
+data/
+reports/
+
+# ===== 第三方参考软件（版权归原作者，非本项目代码）=====
+Tai---电脑应用使用时间监测.zip
+
+# ===== 编译产物与运行缓存 =====
+# 源码仓库不存二进制；EXE 请走 GitHub Releases 发布
+Monitor.exe
+_dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 运行期临时文件 =====
+*.lock
+*.pid
+*.log
+stop.flag
+diag.log
+panel_check.log
+panel_error.log
+app_error.log
+
+# ===== 编辑器 / 系统文件 =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

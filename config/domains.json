@@ -1,0 +1,8 @@
+{
+  "工作": ["github.com", "gitlab.com", "gitee.com", "docs.qq.com", "doc.weixin.qq.com", "exmail.qq.com", "mail.qq.com", "cnki.net", "arxiv.org", "scholar.google.com", "stackoverflow.com", "notion.so", "feishu.cn", "tencent.com", "office.com", "microsoft.com", "juejin.cn", "cnblogs.com", "csdn.net", "work.weixin.qq.com"],
+  "社交": ["weixin.qq.com", "weibo.com", "zhihu.com", "xiaohongshu.com", "douban.com", "qq.com", "facebook.com", "x.com", "twitter.com", "reddit.com", "tieba.baidu.com", "linkedin.com"],
+  "视频": ["bilibili.com", "youtube.com", "douyin.com", "iqiyi.com", "youku.com", "v.qq.com", "netflix.com", "tiktok.com", "acfun.cn", "mgtv.com", "ixigua.com"],
+  "资讯": ["baidu.com", "news.qq.com", "sina.com.cn", "thepaper.cn", "36kr.com", "huxiu.com", "google.com", "bing.com", "sohu.com", "163.com", "ifeng.com"],
+  "购物": ["taobao.com", "jd.com", "pinduoduo.com", "tmall.com", "amazon.cn", "suning.com", "xiaomi.com", "dangdang.com"],
+  "其他": []
+}
